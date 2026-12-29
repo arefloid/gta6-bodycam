@@ -1,40 +1,40 @@
-# Bodycam: вид с нательной камеры для GTA 6
+# Bodycam: a body camera view for GTA 6
 
-**Русский** | [English](README.en.md)
+**English** | [Русский](README.ru.md)
 
-Мод превращает вид от первого лица в запись с нательной камеры, как в игре Bodycam. Только для сюжетного режима.
+This mod makes first person look like body camera footage, as in the game Bodycam. Story mode only.
 
-![Ночь, машина на обочине](screenshots/car.jpg)
-![Оружие в руках](screenshots/weapon.jpg)
-![Рамка на лице NPC](screenshots/face.jpg)
+![A car by the road at night](screenshots/car.jpg)
+![Weapon in hand](screenshots/weapon.jpg)
+![A frame on an NPC's face](screenshots/face.jpg)
 
-## Что он делает
+## What it does
 
-- **Камера** двигается вместе с телом: шаги, повороты, торможение и кочки за рулём.
-- **Объектив:** рыбий глаз, тёмные подвижные углы, хроматическая аберрация, лёгкое размытие краёв и шум.
-- **Оружие** двигается отдельно от камеры: у него есть вес, инерция и отдача. Пистолет, винтовка и дробовик ведут себя по-разному.
-- **Белые рамки** захватывают лица NPC и следят за ними: до 30 метров, до шести лиц сразу.
+- **Camera** moves with the body: footsteps, turns, braking, and bumps when you drive.
+- **Lens:** fisheye, dark corners that move, chromatic aberration, slightly soft edges and noise.
+- **Weapons** move separately from the camera, with weight, inertia and recoil. Pistols, rifles and shotguns each behave differently.
+- **White frames** lock onto NPC faces and track them, up to 30 metres away and up to six faces at once.
 
-## Что нужно
+## Requirements
 
-- GTA 6, сборка **1.0.2.1**.
-- [ViceHook](https://github.com/0x000NULL/vicehook/releases) вместе с ViceMenu. Проверено на версии **0.38.0**, нужна не ниже 0.32.0.
-- Мод проверен с VODKA. С другими загрузчиками я его не проверял.
+- GTA 6, build **1.0.2.1**.
+- [ViceHook](https://github.com/0x000NULL/vicehook/releases) with ViceMenu. Tested on **0.38.0**, needs 0.32.0 or newer.
+- Tested with VODKA. I haven't tried other loaders.
 
-## Установка
+## Install
 
-Скачайте `bodycam-2.4.2.zip` со страницы [Releases](https://github.com/arefloid/gta6-bodycam/releases/latest). Распаковывать не нужно.
+Download `bodycam-2.4.2.zip` from [Releases](https://github.com/arefloid/gta6-bodycam/releases/latest). Don't unzip it.
 
-**Через установщик ViceHook**
-1. Закройте игру.
-2. Перетащите архив на `install.bat` в папке ViceHook.
+**With the ViceHook installer**
+1. Close the game.
+2. Drag the zip onto `install.bat` in the ViceHook folder.
 
-**Вручную**
-1. Закройте игру и откройте архив.
-2. Скопируйте `BodycamLens.asi` из папки `asi` в папку `mods`, туда, где лежит `ViceHook.dll`.
-3. Скопируйте папку `scripts` в ту же папку `mods`.
+**By hand**
+1. Close the game and open the zip.
+2. Copy `BodycamLens.asi` from the `asi` folder into the `mods` folder, next to `ViceHook.dll`.
+3. Copy the `scripts` folder into the same `mods` folder.
 
-Должно получиться так:
+It should look like this:
 
 ```text
 mods\
@@ -44,47 +44,47 @@ mods\
   scripts\bodycam\main.lua, weapon.lua, faces.lua, manifest.ini
 ```
 
-## Управление
+## Controls
 
-- **F12** включает и выключает мод.
-- **F4 > Lua mods > Bodycam** открывает настройки.
+- **F12** turns the mod on and off.
+- **F4 > Lua mods > Bodycam** opens the settings.
 
-| Настройка | Что меняет |
+| Setting | What it changes |
 |---|---|
-| Body movement | Движение камеры пешком |
-| Movement in vehicles | Движение камеры в машине |
-| Movement of the weapon | Движение оружия в руках |
-| Fisheye, Fisheye in vehicles | Рыбий глаз пешком и за рулём |
-| Wide view | Ширина обзора |
-| Frames on faces | Рамки на лицах: On или Off |
-| Frames on faces: delay, ms | Если рамка отстаёт от лица, уменьшите. Если забегает вперёд, увеличьте |
-| Hide the crosshair | Убирает прицел, когда оружие в руках |
-| Dark corners, Colour fringe, Soft edges, Sensor noise | Тёмные углы, цветная кайма, размытие краёв, шум |
+| Body movement | Camera movement on foot |
+| Movement in vehicles | Camera movement in a vehicle |
+| Movement of the weapon | Movement of the weapon in your hands |
+| Fisheye, Fisheye in vehicles | Fisheye on foot and when driving |
+| Wide view | How wide the view is |
+| Frames on faces | Face frames: On or Off |
+| Frames on faces: delay, ms | Lower it if the frame lags behind the face. Raise it if the frame runs ahead |
+| Hide the crosshair | Removes the crosshair while you hold a weapon |
+| Dark corners, Colour fringe, Soft edges, Sensor noise | Strength of each lens effect |
 
-В VODKA включите вид от первого лица (**F7**) и поставьте угол обзора первого лица **119** в меню **F10**.
+In VODKA, turn on first person (**F7**) and set the first-person FOV to **119** in the **F10** menu.
 
-## Если что-то не так
+## Troubleshooting
 
-- **Мод не появился в меню:** проверьте, что папка называется `mods\scripts\bodycam` и в ней лежит `main.lua`.
-- **Настройки есть, а картинка обычная:** рядом с `ViceHook.dll` нет `BodycamLens.asi`.
-- **Пропало тело или оружие:** нажмите F12. Если не помогло, закройте тяжёлые программы: игре может не хватать памяти.
-- **Камера поднимается, когда оглядываешься на мотоцикле:** это известная проблема, пока не исправлена.
+- **The mod isn't in the menu:** check that the folder is `mods\scripts\bodycam` and that `main.lua` is in it.
+- **The settings are there but the picture looks normal:** `BodycamLens.asi` is missing next to `ViceHook.dll`.
+- **Your body or weapon disappears:** press F12. If that doesn't help, close heavy programs, as the game may be out of memory.
+- **The camera rises when you look back on a motorcycle:** this is a known issue and isn't fixed yet.
 
-Когда пишете об ошибке, приложите `mods\ViceHook.log`. Мод сам сохраняет в папку `mods` несколько кадров для проверки: `bodycam-check.png`, `bodycam-face.png`, `bodycam-gun.png`. Их можно удалить.
+When you report a problem, attach `mods\ViceHook.log`. The mod also saves a few frames for checking in the `mods` folder: `bodycam-check.png`, `bodycam-face.png` and `bodycam-gun.png`. You can delete them.
 
-## Удаление
+## Uninstall
 
-Закройте игру, удалите `BodycamLens.asi` и папку `scripts\bodycam`. Если ставили через установщик: `install.bat -RemoveMod bodycam`.
+Close the game, then delete `BodycamLens.asi` and the `scripts\bodycam` folder. If you used the installer, run `install.bat -RemoveMod bodycam`.
 
-## Сборка из исходников
+## Build from source
 
-Исходники лежат в папке `source`. Lua-часть собирать не нужно. Для `BodycamLens.asi` откройте **x64 Native Tools Command Prompt for VS 2022**, укажите папку SDK из релиза ViceHook и запустите `build.bat`:
+The source is in the `source` folder. The Lua part needs no build. For `BodycamLens.asi`, open **x64 Native Tools Command Prompt for VS 2022**, set the path to the SDK folder from the ViceHook release and run `build.bat`:
 
 ```bat
 set VICEHOOK_SDK=C:\ViceHook\SDK
 source\plugin\build.bat
 ```
 
-## Лицензия
+## License
 
 [MIT](LICENSE)
