@@ -4,6 +4,7 @@
 
 *[English below](#english)*
 
+![Ночь, машина на обочине](screenshots/car.jpg)
 ![Оружие в руках](screenshots/weapon.jpg)
 ![Рамка на лице NPC](screenshots/face.jpg)
 
