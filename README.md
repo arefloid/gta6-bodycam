@@ -1,8 +1,8 @@
 # Bodycam: вид с нательной камеры для GTA 6
 
-Мод превращает вид от первого лица в запись с нательной камеры, как в игре Bodycam. Только для сюжетного режима.
+**Русский** | [English](README.en.md)
 
-*[English below](#english)*
+Мод превращает вид от первого лица в запись с нательной камеры, как в игре Bodycam. Только для сюжетного режима.
 
 ![Ночь, машина на обочине](screenshots/car.jpg)
 ![Оружие в руках](screenshots/weapon.jpg)
@@ -85,16 +85,6 @@ set VICEHOOK_SDK=C:\ViceHook\SDK
 source\plugin\build.bat
 ```
 
----
+## Лицензия
 
-## English
-
-A body camera look for first person in GTA 6, story mode only: a moving camera, fisheye lens, dark corners, weapons with weight and recoil, and white frames that track NPC faces.
-
-**You need** game build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook/releases) with ViceMenu (tested on 0.38.0, 0.32.0 or newer). Tested with VODKA only.
-
-**Install:** get the zip from [Releases](https://github.com/arefloid/gta6-bodycam/releases/latest), close the game and drop `bodycam-2.4.2.zip` on ViceHook's `install.bat`. By hand: copy `BodycamLens.asi` from the zip's `asi` folder and the whole `scripts` folder into `mods`, next to `ViceHook.dll`.
-
-**Use:** F12 turns the mod on and off. Settings are in F4 > Lua mods > Bodycam. In VODKA, turn first person on (F7) and set its FOV to 119 (F10).
-
-**Uninstall:** delete `BodycamLens.asi` and `scripts\bodycam`.
+[MIT](LICENSE)
