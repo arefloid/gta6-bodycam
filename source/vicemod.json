@@ -1,0 +1,7 @@
+{
+  "id": "bodycam",
+  "name": "Bodycam",
+  "version": "2.4.2",
+  "game_build": "1.0.2.1",
+  "needs": { "vicehook": "0.32.0" }
+}
